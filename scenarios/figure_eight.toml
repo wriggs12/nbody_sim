@@ -1,0 +1,13 @@
+# Chenciner–Montgomery figure-eight three-body choreography.
+# Period ≈ 6.3259 time units.
+[scenario]
+kind = "figure_eight"
+
+[sim]
+dt = 0.001
+steps = 63259   # ~10 periods
+
+[output]
+snapshots = "out/figure_eight.bin"
+diagnostics = "out/figure_eight_diag.csv"
+snapshot_every = 50

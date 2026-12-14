@@ -1,0 +1,17 @@
+# Cold collapse: bodies at rest filling a cube. Free-fall time ≈ 1.5.
+seed = 42
+
+[scenario]
+kind = "uniform_cube"
+n = 1000
+side = 2.0
+
+[sim]
+dt = 0.002
+steps = 2000    # t = 4
+softening = 0.05
+
+[output]
+snapshots = "out/uniform_cube.bin"
+diagnostics = "out/uniform_cube_diag.csv"
+snapshot_every = 10

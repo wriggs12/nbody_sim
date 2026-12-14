@@ -1,0 +1,15 @@
+# Equal-mass circular binary. Period = 2π/√2 ≈ 4.443 time units.
+[scenario]
+kind = "two_body"
+m1 = 1.0
+m2 = 1.0
+separation = 1.0
+
+[sim]
+dt = 0.004443   # ~1000 steps per orbit
+steps = 10000   # ~10 orbits
+
+[output]
+snapshots = "out/two_body.bin"
+diagnostics = "out/two_body_diag.csv"
+snapshot_every = 10

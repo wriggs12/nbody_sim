@@ -1,0 +1,13 @@
+# Sun, Mercury, Venus, Earth–Moon, Mars from J2000 elements.
+# Units: AU, solar masses, years (G = 4π², set automatically).
+[scenario]
+kind = "inner_solar_system"
+
+[sim]
+dt = 0.0005     # years; ~480 steps per Mercury orbit
+steps = 20000   # 10 years
+
+[output]
+snapshots = "out/inner_solar_system.bin"
+diagnostics = "out/inner_solar_system_diag.csv"
+snapshot_every = 20

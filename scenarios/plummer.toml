@@ -1,0 +1,17 @@
+# Plummer sphere in equilibrium, standard N-body units
+# (M = 1, G = 1, E = -1/4; crossing time ≈ 2.8).
+seed = 42
+
+[scenario]
+kind = "plummer"
+n = 2000
+
+[sim]
+dt = 0.005
+steps = 2000    # t = 10
+softening = 0.05
+
+[output]
+snapshots = "out/plummer.bin"
+diagnostics = "out/plummer_diag.csv"
+snapshot_every = 20

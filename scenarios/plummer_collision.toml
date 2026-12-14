@@ -1,0 +1,20 @@
+# Two Plummer spheres (mass 1 each) on an off-centre collision course.
+# Bodies 0..n/2 start on the left, n/2..n on the right.
+seed = 42
+
+[scenario]
+kind = "plummer_collision"
+n = 2000
+separation = 6.0
+impact_parameter = 1.0
+approach_speed = 0.5
+
+[sim]
+dt = 0.005
+steps = 6000    # t = 30
+softening = 0.05
+
+[output]
+snapshots = "out/plummer_collision.bin"
+diagnostics = "out/plummer_collision_diag.csv"
+snapshot_every = 30

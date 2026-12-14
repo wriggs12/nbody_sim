@@ -1,0 +1,9 @@
+[package]
+name = "nbody-viz"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clap.workspace = true
+macroquad.workspace = true
+nbody-core.workspace = true

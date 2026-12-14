@@ -1,0 +1,7 @@
+[package]
+name = "nbody-io"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+nbody-core.workspace = true

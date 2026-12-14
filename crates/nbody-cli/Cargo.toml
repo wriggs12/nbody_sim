@@ -1,0 +1,12 @@
+[package]
+name = "nbody-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+nbody-core = { workspace = true, features = ["serde"] }
+nbody-io.workspace = true
+serde.workspace = true
+toml.workspace = true
